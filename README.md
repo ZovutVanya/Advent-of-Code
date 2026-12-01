@@ -1,3 +1,3 @@
-# [Advent of Code 2025](https://adventofcode.com/2025)
+# [Advent of Code](https://adventofcode.com)
 
-View my [leaderboard](https://adventofcode.com/2025/leaderboard/private/view/4285437?view_key=896096f1)
+View my 2026 [leaderboard](https://adventofcode.com/2026/leaderboard/private/view/4285437?view_key=896096f1)
