@@ -105,18 +105,17 @@ grid = build_full_grid(graph, incomplete_grid, side_len)
 # print(grid)
 center_idx = side_len // 2
 print(grid[(center_idx, center_idx)])
-grid_inverted = {v: k for k, v in grid.items()}
-print(grid_inverted[1])
-print(grid_inverted[2])
-print(grid_inverted[3])
+# grid_inverted = {v: k for k, v in grid.items()}
+# print(grid_inverted[1])
+# print(grid_inverted[2])
+# print(grid_inverted[3])
 # The light with ID 1 goes at coordinates 47,30.
 # The light with ID 2 goes at coordinates 29,59.
 # The light with ID 3 goes at coordinates 56,35.
 
 
 def square_symmetries() -> list[Callable[[int, int], tuple[int, int]]]:
-    # All 8 rigid symmetries of a square grid: 4 rotations x (no flip or horizontal flip).
-    transforms: list[Callable[[int, int], tuple[int, int]]] = []
+    transforms = []
     for flip in (False, True):
         for rot in range(4):
 
