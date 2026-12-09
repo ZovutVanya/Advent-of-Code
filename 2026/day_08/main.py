@@ -21,9 +21,9 @@ while len(password) < password_end:
 print(password[start - 1 : password_end])
 
 
-# for 100 trillions of chars we would need around 100 TB of memory, so we can't bruteforce this
+# for 100 trillions of chars we would need around 100 TB of memory, so we can't bruteforce this (okay, Sam, YOU can)
 # every char originally comes from the seed
-# we can easily find the indexes of the seeked for password
+# we can easily find the indexes of the seeked password
 # we need to understand, at what step did the index come about, to trace it back to the seed
 # let delta be how far past the initial seed the index sits
 # the total number of characters appended across steps 1 through g is the g-th triangular number g*(g+1)/2
